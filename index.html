@@ -1,162 +1,308 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portofolio Ahmad Kurniawan — Junior Programmer, IT Support, Web Developer.">
-  <title>Ahmad Kurniawan | IT & Web Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="navbar">
-    <a class="brand" href="#home">AK<span>.</span></a>
-    <button class="menu-toggle" aria-label="Buka menu">☰</button>
-    <nav class="nav-links">
-      <a href="#about">Tentang</a>
-      <a href="#skills">Keahlian</a>
-      <a href="#experience">Pengalaman</a>
-      <a href="#education">Pendidikan</a>
-      <a href="#contact">Kontak</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmad Kurniawan | Portfolio</title>
+    <!-- Font Awesome untuk Ikon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts (Modern & Clean) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">&lt;A.K/&gt;</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#tentang" class="nav-item">Tentang</a></li>
+          <li><a href="#pengalaman" class="nav-item">Pengalaman</a></li>
+          <li><a href="#skills" class="nav-item">Keahlian</a></li>
+          <li><a href="#penghargaan" class="nav-item">Prestasi</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
     </nav>
-  </header>
 
-  <main>
-    <section id="home" class="hero section">
-      <div class="hero-copy">
-        <p class="eyebrow">IT • WEB DEVELOPMENT • IT SUPPORT</p>
-        <h1>Ahmad<br><span>Kurniawan.</span></h1>
-        <p class="hero-text">
-          Lulusan D4 Teknik Informatika dengan pengalaman di IT Support,
-          pengembangan aplikasi web, networking, troubleshooting, dan administrasi.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#contact">Hubungi Saya</a>
-          <a class="btn secondary" href="cv-ahmad-kurniawan.pdf" download>Download CV</a>
+    <!-- Hero Section -->
+    <section class="hero" id="tentang">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <div class="greeting">&lt;Halo Dunia!&gt;</div>
+          <h1>Saya <span class="highlight">Ahmad Kurniawan</span></h1>
+          <p class="typing-text">IT Support & Web Developer</p>
+          <p class="hero-desc">
+            Lulusan D4 Teknik Informatika dengan pengalaman nyata di bidang IT
+            Support, Admin Warehouse, dan Web Development. Siap membangun solusi
+            digital yang aman dan efisien.
+          </p>
+          <div class="hero-buttons">
+            <a href="#pengalaman" class="btn primary-btn"
+              >Jelajahi Portofolio</a
+            >
+            <a href="#footer" class="btn secondary-btn">Hubungi Saya</a>
+          </div>
         </div>
-      </div>
-      <div class="hero-card">
-        <div class="avatar">AK</div>
-        <p class="card-label">CURRENT ROLE</p>
-        <h2>Junior Programmer</h2>
-        <p>Software development, system maintenance, IT operation & support.</p>
-        <div class="location">📍 Aceh, Indonesia</div>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">01 — TENTANG</p>
-        <h2>Teknologi yang dibuat untuk menyelesaikan masalah.</h2>
-      </div>
-      <div class="about-grid">
-        <p>
-          Saya adalah lulusan Diploma IV Teknik Informatika dari Politeknik Negeri
-          Lhokseumawe dengan IPK 3,25/4,00. Saya memiliki pengalaman dalam IT support,
-          pemrograman, networking, hardware & software, serta administrasi.
-        </p>
-        <p>
-          Saya terbiasa bekerja dalam tim, beradaptasi dengan kebutuhan pekerjaan,
-          melakukan troubleshooting, mengelola sistem, dan membantu pengembangan
-          aplikasi web/mobile sesuai kebutuhan organisasi.
-        </p>
-      </div>
-    </section>
-
-    <section id="skills" class="section alt">
-      <div class="section-heading">
-        <p class="eyebrow">02 — KEAHLIAN</p>
-        <h2>Skillset</h2>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card"><span>01</span><h3>Programming</h3><p>HTML, PHP, MySQL, Visual Studio Code, dan pengembangan aplikasi web.</p></article>
-        <article class="skill-card"><span>02</span><h3>IT Support</h3><p>Troubleshooting hardware/software, instalasi, maintenance, dan dukungan pengguna.</p></article>
-        <article class="skill-card"><span>03</span><h3>Networking</h3><p>Layanan jaringan, pemeliharaan perangkat, dan troubleshooting konektivitas.</p></article>
-        <article class="skill-card"><span>04</span><h3>IT Operation</h3><p>Pemeliharaan sistem, keamanan data, project support, dan administrasi IT.</p></article>
-        <article class="skill-card"><span>05</span><h3>Office & Design</h3><p>Microsoft Office dan Adobe Photoshop untuk kebutuhan administrasi dan desain.</p></article>
-        <article class="skill-card"><span>06</span><h3>Soft Skills</h3><p>Kerja sama tim, adaptasi, rasa ingin tahu, manajemen waktu, dan bekerja di bawah tekanan.</p></article>
-      </div>
-    </section>
-
-    <section id="experience" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">03 — PENGALAMAN</p>
-        <h2>Perjalanan profesional</h2>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-date">MAR 2025 — DES 2025</div>
-          <div><h3>Junior Programmer</h3><p class="company">Diskominsa Aceh Jaya · Krueng Sabee, Aceh Jaya</p>
-          <ul><li>Membantu merancang, mengembangkan, dan mengimplementasikan aplikasi web/mobile sesuai kebutuhan instansi.</li><li>Melakukan pemeliharaan dan perbaikan sistem.</li><li>Menjaga keamanan data sesuai standar pemerintah daerah.</li></ul></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">JUN 2023 — NOV 2023</div>
-          <div><h3>IT Support — Pegawai Magang</h3><p class="company">PT. Solusi Bangun Andalas · Lhoknga, Aceh Besar</p>
-          <ul><li>Bertanggung jawab atas layanan jaringan, pemrograman, instalasi, dan pemeliharaan.</li></ul></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">DES 2021 — DES 2022</div>
-          <div><h3>Admin Warehouse — Pegawai Kontrak</h3><p class="company">Mitra Tokopedia · Pasar Minggu, Jakarta Selatan</p>
-          <ul><li>Menangani order, informasi pengiriman, ketersediaan produk, dan harga produk.</li></ul></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">SEP 2021 — FEB 2022</div>
-          <div><h3>Admin Warehouse Unit Payfazz — Pegawai Kontrak</h3><p class="company">PT. Krista Aulia Cakrawala · Pasar Minggu, Jakarta Selatan</p>
-          <ul><li>Menangani order masuk, informasi pengiriman, ketersediaan produk, dan harga.</li></ul></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">SEP 2020 — FEB 2021</div>
-          <div><h3>Admin & Digital Marketing — Pegawai Kontrak</h3><p class="company">PT. Ismatiur Expedisi · Lenteng Agung, Jakarta Selatan</p>
-          <ul><li>Menangani Facebook, Instagram, dan website perusahaan.</li><li>Menyusun, mengedit, dan mengoreksi memo, laporan, serta proposal penawaran.</li><li>Mengoperasikan dan melakukan servis printer, komputer, dan jaringan.</li><li>Menangani pengurusan website dan pengembangan.</li></ul></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">JUN 2019 — AGS 2019</div>
-          <div><h3>IT Developer Web — Pegawai Magang</h3><p class="company">PT. Jakarta Process Automation · Rawamangun, Jakarta Timur</p>
-          <ul><li>Menjalankan proyek pengembangan perangkat lunak dari awal hingga selesai dengan penyelesaian tepat waktu.</li></ul></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="education" class="section alt">
-      <div class="section-heading">
-        <p class="eyebrow">04 — PENDIDIKAN & PENCAPAIAN</p>
-        <h2>Fondasi dan pencapaian</h2>
-      </div>
-      <div class="two-col">
-        <div>
-          <div class="info-block"><span>2016 — 2020</span><h3>Diploma IV Teknik Informatika</h3><p>Politeknik Negeri Lhokseumawe · IPK 3,25 / 4,00</p></div>
-          <div class="info-block"><span>2013 — 2016</span><h3>SMA/Sederajat IPA</h3><p>SMAN Unggul Pidie Jaya</p></div>
-        </div>
-        <div class="awards">
-          <h3>Penghargaan</h3>
-          <p><b>Juara 1</b> — Inovasi Produk i-SAT V, Himpunan Mahasiswa Teknik Industri Universitas Syiah Kuala (2016)</p>
-          <p><b>Juara 1</b> — FLS2N Desain Poster Putra, Dinas Pendidikan Kabupaten Pidie Jaya (2014)</p>
-          <p><b>Anggota PASKIBRAKA</b> — Pidie Jaya (2015)</p>
-          <p><b>Anggota HIMATIK</b> — Politeknik Negeri Lhokseumawe (2017–2018)</p>
+        <div class="hero-image-wrapper">
+          <img
+            src="assets/img/profile2.jpg"
+            alt="Ahmad Kurniawan"
+            class="hero-img"
+            onerror="
+              this.src =
+                'https://via.placeholder.com/300x300/0a192f/64ffda?text=AK'
+            "
+          />
+          <div class="glowing-ring"></div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact-section">
-      <div>
-        <p class="eyebrow">05 — KONTAK</p>
-        <h2>Mari terhubung.</h2>
-        <p>Terbuka untuk peluang kerja, kolaborasi, dan proyek di bidang IT & pengembangan web.</p>
-      </div>
-      <div class="contact-links">
-        <a href="mailto:ahmadkurniawan.s.tr.t@gmail.com">✉ ahmadkurniawan.s.tr.t@gmail.com</a>
-        <a href="tel:+6282275524484">☎ +62 822-7552-4484</a>
-        <a href="https://www.linkedin.com/in/kurniawan-ahmad" target="_blank" rel="noopener">in LinkedIn</a>
+    <!-- Pengalaman Kerja -->
+    <section id="pengalaman" class="section-bg">
+      <div class="container">
+        <div class="section-header">
+          <!-- <span class="section-tag">/ Pengalaman</span> -->
+          <h2 class="section-title">
+            Perjalanan Karier <span class="highlight">Saya</span>
+          </h2>
+        </div>
+        <div class="experience-grid">
+          <div class="exp-card fade-in">
+            <div class="card-header">
+              <h3>Junior Programmer</h3>
+              <span class="date">Mar 2025 - Des 2025</span>
+            </div>
+            <h4 class="company">
+              Diskominsa Aceh Jaya <span class="badge">Kontrak</span>
+            </h4>
+            <ul>
+              <li>
+                <i class="fas fa-code"></i> Merancang & mengembangkan aplikasi
+                web/mobile instansi.
+              </li>
+              <li>
+                <i class="fas fa-tools"></i> Pemeliharaan sistem & keamanan data
+                pemerintah.
+              </li>
+            </ul>
+          </div>
+
+          <div class="exp-card fade-in">
+            <div class="card-header">
+              <h3>IT Support</h3>
+              <span class="date">Jun 2023 - Nov 2023</span>
+            </div>
+            <h4 class="company">
+              PT. Solusi Bangun Andalas <span class="badge">Magang</span>
+            </h4>
+            <ul>
+              <li>
+                <i class="fas fa-network-wired"></i> Manajemen jaringan &
+                instalasi infrastruktur IT.
+              </li>
+              <li>
+                <i class="fas fa-laptop"></i> Troubleshooting hardware &
+                software secara langsung.
+              </li>
+            </ul>
+          </div>
+
+          <div class="exp-card fade-in">
+            <div class="card-header">
+              <h3>Admin Warehouse</h3>
+              <span class="date">Sep 2021 - Des 2022</span>
+            </div>
+            <h4 class="company">
+              PT. Krista Aulia Cakrawala (Unit Payfazz)
+              <span class="badge">Kontrak</span>
+              <span
+                style="
+                  color: var(--text-muted);
+                  font-size: 0.8rem;
+                  margin: 0 5px;
+                "
+                >&</span
+              >
+              Mitra Tokopedia
+            </h4>
+            <ul>
+              <li>
+                <i class="fas fa-truck"></i> Bertanggung jawab penuh atas setiap
+                orderan masuk dan informasi terkait pengiriman.
+              </li>
+              <li>
+                <i class="fas fa-boxes"></i> Mengelola ketersediaan stok produk
+                yang dijual serta melakukan update harga produk secara berkala.
+              </li>
+              <li>
+                <i class="fas fa-clipboard-list"></i> Melakukan koordinasi
+                logistik untuk memastikan kelancaran distribusi barang.
+              </li>
+            </ul>
+          </div>
+
+          <div class="exp-card fade-in">
+            <div class="card-header">
+              <h3>Admin & Digital Marketing</h3>
+              <span class="date">Sep 2020 - Feb 2021</span>
+            </div>
+            <h4 class="company">
+              PT. Ismatirr Expedisi <span class="badge">Kontrak</span>
+            </h4>
+            <ul>
+              <li>
+                <i class="fas fa-globe"></i> Mengelola media sosial dan
+                pengembangan website.
+              </li>
+              <li>
+                <i class="fas fa-file-alt"></i> Menyusun laporan, proposal, dan
+                memo perusahaan.
+              </li>
+            </ul>
+          </div>
+
+          <div class="exp-card fade-in">
+            <div class="card-header">
+              <h3>IT Developer Web</h3>
+              <span class="date">Jun 2019 - Agu 2019</span>
+            </div>
+            <h4 class="company">
+              PT. Jakarta Process Automation <span class="badge">Magang</span>
+            </h4>
+            <ul>
+              <li>
+                <i class="fas fa-project-diagram"></i> Mengelola siklus
+                pengembangan perangkat lunak.
+              </li>
+              <li>
+                <i class="fas fa-clock"></i> Memastikan pengiriman proyek tepat
+                waktu.
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
-  </main>
 
-  <footer>
-    <span>© 2026 Ahmad Kurniawan</span>
-    <span>Built for the web.</span>
-  </footer>
-  <script src="script.js"></script>
-</body>
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <!-- <span class="section-tag">/ Kompetensi</span> -->
+          <h2 class="section-title">
+            Tech Stack & <span class="highlight">Keahlian</span>
+          </h2>
+        </div>
+
+        <div class="skills-container">
+          <div class="skill-box fade-in">
+            <h4><i class="fas fa-microchip"></i> Hard Skill</h4>
+            <div class="skill-tags">
+              <span class="tag">HTML & PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Jaringan</span>
+              <span class="tag">Troubleshooting</span>
+              <span class="tag">Windows/Linux</span>
+            </div>
+          </div>
+
+          <div class="skill-box fade-in">
+            <h4><i class="fas fa-users"></i> Soft Skill</h4>
+            <div class="skill-tags">
+              <span class="tag soft">Kerja Sama Tim</span>
+              <span class="tag soft">Adaptasi Cepat</span>
+              <span class="tag soft">Manajemen Waktu</span>
+              <span class="tag soft">Problem Solver</span>
+            </div>
+          </div>
+
+          <div class="skill-box fade-in">
+            <h4><i class="fas fa-tools"></i> Tools</h4>
+            <div class="skill-tags">
+              <span class="tag tool">VS Code</span>
+              <span class="tag tool">Photoshop</span>
+              <span class="tag tool">MS Office</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Penghargaan & Organisasi -->
+    <section id="penghargaan" class="section-bg">
+      <div class="container">
+        <div class="section-header">
+          <!-- <span class="section-tag">/ Pencapaian</span> -->
+          <h2 class="section-title">
+            Prestasi & <span class="highlight">Organisasi</span>
+          </h2>
+        </div>
+        <div class="award-grid">
+          <div class="award-card fade-in">
+            <i class="fas fa-flag fa-2x" style="color: #64ffda"></i>
+            <h4>PASKIBRAKA</h4>
+            <p>Kabupaten Pidie Jaya, 2015</p>
+          </div>
+          <div class="award-card fade-in">
+            <i class="fas fa-lightbulb fa-2x" style="color: #ffd700"></i>
+            <h4>Juara 1 i-SAT V</h4>
+            <p>Inovasi Produk (Unsyiah, 2016)</p>
+          </div>
+          <div class="award-card fade-in">
+            <i class="fas fa-paint-brush fa-2x" style="color: #ff79c6"></i>
+            <h4>Juara 1 FLS2N</h4>
+            <p>Desain Poster (Dinas Pendidikan, 2014)</p>
+          </div>
+          <div class="award-card fade-in">
+            <i class="fas fa-user-graduate fa-2x" style="color: #8be9fd"></i>
+            <h4>HIMATIK</h4>
+            <p>Anggota Aktif (Politeknik Lhokseumawe)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="logo-bottom">&lt;A.K/&gt;</div>
+          <p>Membangun masa depan digital, satu baris kode pada satu waktu.</p>
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/kurniawan-ahmad/"
+              target="_blank"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://instagram.com/ahmadk_usman" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="mailto:ahmadkurniawan.s.tr.t@gmail.com" target="_blank"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a href="assets/doc/cv-ahmad-kurniawan.pdf">
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+          <p class="copyright">
+            &copy; 2026 Ahmad Kurniawan. | D4 Teknik Informatika
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script Eksternal -->
+    <script src="assets/js/script.js"></script>
+  </body>
 </html>
